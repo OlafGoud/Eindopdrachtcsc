@@ -1,0 +1,24 @@
+\documentclass{article}
+\usepackage{style}
+
+\begin{document}
+
+  \section{Eindopdracht CSC}
+  \begin{enumerate}
+    \item Olaf Goudriaan (1071349)
+    \item Fanuel Hadgu (1087006)
+  \end{enumerate}
+
+  Het plan is om een controller te maken voor de VGA poort van de fpga.
+  
+  Leerdoel 1, Voor dit leerdoel wordt er een module gemaakt die aan de VGA poort aanstuurt. Deze zal verschillende registers hebben, Hline, Vline, data en nog andere. Waarschijnlijk wordt de resolutie 640x480.
+
+  Leerdoel 2, Voor dit leerdoel wordt er met de platform designer een systeem gemaakt voor de NIOS2 processor. Dit systeem is aangesloten op het systeem van leerdoel 1
+
+  Leerdoel 3, Voor dit leerdoel wordt er op het systeem van leerdoel 2 een RTOS gemaakt die als soort van GPU zal functioneren. Deze zal instructies krijgen en verwerken en daarmee de VGA controller aansturen.
+
+  Leerdoel 4, Voor dit leerdoel wordt er een linux image op de hardcore gezet. Hierop worden er character devices gemaakt waarmee er met de NIOS2 processor/RTOS gepraat kan worden. Daarnaast zal hier een programma komen dat de instructies naar de RTOS zal sturen, die dit zal verwerken en de VGA driver zal aansturen.
+
+  Leerdoel 5, Voor dit leerdoel zal het filter van de opdrachten van week 4 op de hard core geprogrammeerd worden en in VHDL gemaakt worden. En aan de hand daarvan een conclusie getrokken worden welke implementatie het beste is.
+
+\end{document}
